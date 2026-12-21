@@ -1,5 +1,5 @@
 {% set name = "robotraconteur_companion" %}
-{% set version = "0.4.4" %}
+{% set version = "0.4.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,13 +7,13 @@ package:
 
 source:
   - url: https://github.com/robotraconteur/robotraconteur_companion/archive/v{{ version }}.tar.gz
-    sha256: f028b2437d66bc524e20c28c9e86d94e46d00a5f0de4dd4dc9468f76c21f6a35
+    sha256: 1445255147e0035e521022ba8269097a5dd0a8fe8b4f8277073613e115197bfa
   - url: https://github.com/robotraconteur/robotraconteur_standard_robdef/archive/refs/tags/group1-v1.tar.gz
     sha256: aad4f122b1240756564d6f3d16258e3fd07febad9e0ceda489c5e32290e64707
     folder: robdef
 
 build:
-  number: 2
+  number: 0
   run_exports:
     - {{ pin_subpackage(name, min_pin='x.x.x') }}
 
